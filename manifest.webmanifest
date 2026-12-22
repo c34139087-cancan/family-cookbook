@@ -1,6 +1,6 @@
 {
- "name": "Mama’s Table",
- "short_name": "Mama’s Table",
+ "name": "Our Table",
+ "short_name": "Our Table",
  "description": "Recipes, stories and kitchen secrets",
  "start_url": "./",
  "scope": "./",
