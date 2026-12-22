@@ -97,7 +97,7 @@ window.RECIPES=[
    "Roll up and cut into pieces about 1 inch wide."
   ],
   "story": "",
-  "note": "Shredded rotisserie chicken is better than canned, but either works.",
+  "note": "How much of each? “Just enough to be able to roll it and cut it still lol.” Shredded rotisserie chicken is better than canned, but either works.",
   "photos": []
  }
 ];
