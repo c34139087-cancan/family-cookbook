@@ -45,7 +45,7 @@ window.RECIPES=[
   "id": "f-yeast-rolls",
   "added": "2026-12-22T15:01:00Z",
   "t": "Yeast Rolls",
-  "cook_name": "Mom (Barbara)",
+  "cook_name": "Mama (Barbara)",
   "ch": "breads",
   "serves": "",
   "time": "About 1 hour to rise, 10 minutes to bake",
