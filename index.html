@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Our family cookbook</title>
+<meta name="description" content="Our family’s recipes, stories and kitchen secrets.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffe391">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/192.png">
+<link rel="apple-touch-icon" href="icons/180.png">
+<meta name="apple-mobile-web-app-title" content="Cookbook">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cherry+Swash:wght@700&family=Caveat:wght@700&family=Lora:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#141c33);--ink:light-dark(#23304f,#eaf0fb);--soft:light-dark(#53618a,#b3c0dc);--title:light-dark(#1f3f86,#bcd2ff);--hand:light-dark(#bf2f2b,#ff9f93);
+--blue:light-dark(#3f6fc0,#34589c);--check:light-dark(#3f6fc080,#5b86d455);--cloth:light-dark(#fff,#1a2644);--navy:light-dark(#1f3f86,#2b478a);
+--rose:light-dark(#bf2f2b,#ff9f93);--pink:light-dark(#fbd0dc,#55293c);--butter:light-dark(#ffe391,#4d4120);--leaf:light-dark(#cfe0f7,#263a66);
+--sky:light-dark(#e4eefb,#202f55);--line:light-dark(#c4d3ec,#37466b);--btn:light-dark(#bf2f2b,#c23f3a);--link:light-dark(#1f3f86,#a9c6ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Lora,Georgia,serif;overflow-x:clip}
+h1,h2,h3,.tt{overflow-wrap:anywhere}h1,h2,h3{font-family:"Cherry Swash",Georgia,serif;line-height:1.1;margin:0;font-weight:700;text-wrap:balance;color:var(--title)}
+.hand{font:700 26px/1.15 Caveat,cursive;color:var(--hand)}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(27px,4vw,36px)}h3{font-size:22px}
+p{margin:0;max-width:66ch}a{color:var(--link)}
+:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+button,input,select,textarea{font:inherit;color:inherit}
+[hidden]{display:none!important}
+.in{max-width:1080px;margin:0 auto;padding-inline:20px}
+.band{padding-block:clamp(28px,5vw,52px)}
+.gingham{background-color:var(--cloth);background-image:linear-gradient(90deg,var(--check) 50%,#0000 50%),linear-gradient(var(--check) 50%,#0000 50%);background-size:28px 28px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .in{display:flex;gap:4px;align-items:center;min-height:60px}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 14px;border-radius:22px;text-decoration:none;color:var(--ink);font-weight:600}
+nav a:first-child{font:700 20px "Cherry Swash",Georgia,serif;margin-right:auto;padding-left:0}
+nav a[aria-current]{background:var(--pink);color:var(--ink)}
+.hero{--h:clamp(330px,44vw,520px);background:light-dark(#ffe391,#22346a);position:relative;text-align:center;overflow:clip}
+.hero::before{content:"";position:absolute;inset:auto 0 0;height:calc(var(--h)*.2533);background:linear-gradient(90deg,var(--check) 50%,#0000 50%) 50% 0/calc(var(--h)*.064) 100%,linear-gradient(var(--check) 50%,#0000 50%) 0 0/100% calc(var(--h)*.064),var(--cloth)}
+.hero .in{padding-top:clamp(24px,4vw,44px);display:grid;justify-items:center;gap:10px;position:relative;z-index:1}
+.hero h1{font-size:clamp(40px,7vw,68px)}
+.hero img{display:block;height:var(--h);margin:-14px auto 0;position:relative;max-width:none;left:50%;transform:translateX(-50%);float:left}
+.hero::after{content:"";display:block;clear:both}
+.cooks{background:var(--pink)}.cooks p{margin-top:8px}.cooks ul{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.cooks li{background:var(--bg);padding:12px 12px 14px;border-radius:6px;text-align:center}.cooks img{display:block;width:100%;aspect-ratio:5/4;object-fit:contain;background:var(--leaf);padding:12%;margin-bottom:10px}
+.row{display:flex;flex-wrap:wrap;gap:10px}#ps:empty{display:none}#ps{font-weight:700}#pl{position:relative;overflow:hidden}#pl input{position:absolute;inset:0;opacity:0;cursor:pointer;min-height:0;height:100%;font-size:0}#pl:focus-within{outline:3px solid var(--rose);outline-offset:2px}.btn:disabled{opacity:.55;cursor:default}
+.thumbs{display:flex;gap:10px;flex-wrap:wrap}.thumbs:empty{display:none}.thumbs img{width:96px;height:96px;object-fit:cover;border-radius:10px;background:#fff}
+.wait{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:12px}.wait li{display:flex;flex-wrap:wrap;gap:14px;align-items:center;background:var(--leaf);border-radius:16px;padding:14px}.wait img{width:84px;height:84px;object-fit:cover;border-radius:10px;background:#fff}
+.orig{margin-top:26px}.orig img{display:block;max-width:min(100%,460px);max-height:70vh;border-radius:10px;margin-top:10px}.tools{margin-top:26px}
+.chips button{min-height:44px;padding:0 16px;border:0;border-radius:22px;background:var(--leaf);font-weight:600;cursor:pointer;text-align:left}.chips:empty{display:none}
+.photo{background:var(--butter);border-radius:18px;padding:clamp(20px,4vw,40px);margin-top:20px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,280px);gap:32px;align-items:center}.photo ol{margin:0}.photo #msgs:empty{display:none}
+.rcard{background:#fff;padding:20px 22px 26px;transform:rotate(3deg);border-radius:6px;box-shadow:0 6px 0 #1f3f8622;position:relative}.rcard .hand{color:#bf2f2b;border-bottom:2px solid #f3a3a1;padding-bottom:6px}.rcard i{display:block;height:24px;border-bottom:1px solid #b9cdef}.rcard img{position:absolute;right:-10px;bottom:-14px;width:84px}
+.feat{background:var(--pink);border-radius:20px;padding:clamp(22px,4vw,44px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:28px;align-items:center;margin-top:22px}.feat img{width:100%;display:block}
+.talk{border-top:2px solid var(--line);margin-top:32px;padding-top:24px}.talk p:empty{display:none}
+.garland{height:64px;background:url(img/garland.webp) 50% 0/auto 64px repeat-x}
+.pieb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:32px;align-items:center}.pieb img{width:100%;display:block}
+.bloom{float:right;width:clamp(110px,20vw,190px);margin:-10px -10px 6px 12px}
+.search{width:min(480px,100%);position:relative;z-index:1}
+input,select,textarea{width:100%;min-height:48px;padding:10px 16px;font-size:17px;background:var(--bg);border:2px solid var(--blue);border-radius:12px}
+.search input{border-radius:24px}
+textarea{min-height:120px;resize:vertical;display:block}
+.chaps{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:12px;margin-top:22px;padding:0;list-style:none}
+.chaps a{display:flex;gap:14px;align-items:center;padding:14px 16px;min-height:88px;height:100%;border-radius:16px;text-decoration:none;color:var(--ink);background:var(--c)}
+.chaps a:hover b{text-decoration:underline}
+.chaps b{display:block;font:700 19px/1.2 "Cherry Swash",Georgia,serif}
+.chaps small{font-size:15px;display:block;line-height:1.35;margin-top:3px}
+.chaps img{width:62px;height:62px;object-fit:contain;flex:none}
+.tag{display:inline-block;background:var(--butter);border-radius:12px;padding:1px 10px;font-size:14px;font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border:0;border-radius:24px;background:var(--btn);color:#fff;font-weight:800;text-decoration:none;cursor:pointer}
+.btn.lite{background:var(--pink);color:var(--ink)}
+.stackv{display:grid;gap:14px;justify-items:start}
+.card{background:var(--bg);border-radius:18px;padding:clamp(20px,4vw,44px)}
+.facts{display:flex;flex-wrap:wrap;gap:6px 26px;margin:0}
+.facts div{display:flex;gap:6px}.facts dt{font-weight:800}.facts dd{margin:0}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;margin-top:26px}
+.scale{display:flex;gap:6px;margin:12px 0 4px;border:0;padding:0}
+.scale label{position:relative}.scale input{position:absolute;opacity:0;inset:0;min-height:0;width:100%;height:100%;cursor:pointer}
+.scale span{display:grid;place-items:center;min-width:48px;height:44px;padding:0 10px;border-radius:22px;background:var(--leaf);font-weight:800}
+.scale input:checked+span{background:var(--navy);color:#fff}.scale input:focus-visible+span{outline:3px solid var(--rose);outline-offset:2px}
+.ing{list-style:none;padding:0;margin:0}
+.ing label{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);cursor:pointer;min-height:44px}
+.ing input{width:22px;height:22px;min-height:0;flex:none;margin:2px 0 0;accent-color:var(--btn)}
+.ing input:checked+span{text-decoration:line-through;color:var(--soft)}
+ol.steps{margin:12px 0 0;padding-left:30px}ol.steps li{padding:6px 0 10px 6px}ol.steps li::marker{font:700 21px "Cherry Swash",Georgia,serif;color:var(--rose)}
+.note{background:var(--butter);border-radius:14px;padding:16px 18px;margin-top:22px}
+.note.p{background:var(--pink)}.note.g{background:var(--leaf)}
+.note dl{margin:6px 0 0}.note dt{font-weight:800}.note dd{margin:0 0 8px}
+.ref h3{margin:34px 0 10px}.ref p+table,.ref p+ul{margin-top:12px}
+table{border-collapse:collapse;width:100%;max-width:760px}
+th{text-align:left;background:var(--navy);color:#fff;padding:9px 12px}
+td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}td:first-child{font-weight:600}
+.ref ul{padding-left:22px;max-width:70ch}.ref li{padding:5px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.chips a{display:flex;align-items:center;min-height:44px;padding:0 16px;border-radius:22px;background:var(--pink);color:var(--ink);font-weight:600;text-decoration:none}
+.conv{background:var(--leaf);border-radius:18px;padding:20px;margin-top:22px;max-width:760px}
+.conv>div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;margin:12px 0}
+form.w{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+form.w label{font-weight:700;display:grid;gap:5px;align-content:start}form.w .f{grid-column:1/-1}
+form.w input,form.w select,form.w textarea{font-weight:400}
+footer{border-top:1px solid var(--line)}
+#say{min-height:1.5em;font-weight:700}
+.slim{display:none}@media(max-width:920px){.wide{display:none}.slim{display:inline}}@media(max-width:700px){.wide{display:none}.slim{display:inline}.feat{grid-template-columns:minmax(0,1fr)!important}.feat img{max-width:190px;margin:auto}.two{grid-template-columns:minmax(0,1fr);gap:26px}
+nav{position:static}nav .in{padding:0}nav a:first-child{display:none}
+nav .in{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);z-index:9;gap:0;padding:4px 6px calc(4px + env(safe-area-inset-bottom,0px));min-height:0}
+nav a{flex:1;flex-direction:column;justify-content:center;padding:4px 2px;font-size:14px;min-height:50px;border-radius:12px}
+nav{border:0}body{padding-bottom:70px}td,th{padding:8px}table{font-size:16px}form.w{grid-template-columns:minmax(0,1fr)}
+.photo{grid-template-columns:minmax(0,1fr)}.rcard{max-width:240px;margin:0 auto;width:100%}.cooks ul{grid-template-columns:repeat(2,minmax(0,1fr))}.pieb{grid-template-columns:minmax(0,1fr)}.pieb img{max-width:260px;margin:auto}.gingham.band{padding-block:20px}.gingham .in{padding-inline:12px}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="in"><a href="#home">Our family cookbook</a><a href="#home" data-n="home">Recipes</a><a href="#try" data-n="try"><span><span class="wide">You gotta try</span><span class="slim">Try</span> this</span></a><a href="#saved" data-n="saved">Saved</a><a href="#shopping" data-n="shopping"><span><span class="wide">Shopping list</span><span class="slim">List</span></span></a><a href="#kitchen" data-n="kitchen"><span><span class="wide">Kitchen help</span><span class="slim">Help</span></span></a><a href="#send" data-n="send"><span>Add<span class="wide"> yours</span></span></a></div></nav>
+
+<main>
+<section id="v-home">
+<div class="hero"><div class="in"><h1>Our Family Cookbook</h1><p class="hand">Recipes, stories and kitchen secrets</p><div class="search"><input id="q" type="search" placeholder="Find a recipe, term or swap" aria-label="Find a recipe, term or swap"></div></div>
+<img src="img/cover.webp" width="1100" height="1011" style="width:auto" alt="A white pitcher full of poppies, peonies, daisies and cornflowers on a blue gingham tablecloth"></div>
+<div class="in band">
+<div id="found" hidden aria-live="polite"></div>
+<p id="hn" class="note" style="margin:0 0 24px" hidden></p><div id="browse"><h2>Pick a chapter</h2><ul class="chaps" id="chaps"></ul></div></div>
+<div class="in" id="tease" style="padding-bottom:clamp(28px,5vw,52px)"></div>
+<div class="band cooks"><div class="in"><h2>Meet the cooks</h2><p>The hands behind every recipe in this book. Photos and a few words about each cook will go here.</p><ul>
+<li><img src="img/rose.webp" alt=""><b class="hand">Mom</b></li><li><img src="img/small.webp" alt=""><b class="hand">Candida</b></li><li><img src="img/corner.webp" alt=""><b class="hand">Elisha</b></li><li><img src="img/small.webp" alt=""><b class="hand">Arizona</b></li></ul></div></div>
+<div class="gingham band"><div class="in"><div class="card pieb"><div class="stackv"><h2>Keep it on your phone</h2><button class="btn" id="inst" hidden>Add the app</button><p><b>iPhone:</b> open this page in Safari, tap the Share button, then “Add to Home Screen.”</p><p><b>Android:</b> open it in Chrome, tap the three dots, then “Add to Home screen” or “Install app.”</p><p>It opens like an app, works without internet once you’ve opened it, and picks up new recipes by itself.</p></div><img src="img/pie.webp" alt="" loading="lazy"></div></div></div>
+</section>
+
+<section id="v-list" hidden><div class="garland"></div><div class="in band"><h1 id="lt"></h1><p id="ld" style="margin-top:8px"></p><ul class="chaps" id="ll"></ul><div id="le" class="stackv" style="margin-top:22px"></div></div></section>
+<section id="v-try" hidden><div class="garland"></div><div class="in band"><h1>You gotta try this!</h1><p style="margin-top:8px">The newest recipes in the book. Make one, then tell the cook how it turned out.</p><div id="tf"></div><h2 id="tm" style="margin-top:40px">More new recipes</h2><ul class="chaps" id="tl"></ul></div></section>
+<section id="v-recipe" class="gingham band" hidden><div class="in" id="rs"></div></section>
+
+<section id="v-shopping" hidden><div class="garland"></div><div class="in band"><h1>Shopping list</h1><p style="margin-top:8px">Kept on this phone or computer. Open any recipe and tap “Add to shopping list.”</p>
+<form id="sf" class="row" style="margin-top:20px"><input id="si" aria-label="Something else to buy" placeholder="Something else to buy" maxlength="120" autocomplete="off" style="flex:1 1 200px;max-width:420px;width:auto"><button class="btn lite">Add</button></form>
+<div class="chips" id="sr"></div><ul class="ing" id="sl" style="margin-top:18px;max-width:620px"></ul><p id="se" style="margin-top:22px">Nothing on the list yet.</p>
+<div class="row" id="sb" style="margin-top:22px"><button class="btn" id="sc">Send or copy the list</button><button class="btn lite" id="sd">Clear what’s checked</button><button class="btn lite" id="sx">Start a new list</button></div><p id="sm" role="status" style="margin-top:12px;font-weight:700"></p></div></section>
+<section id="v-kitchen" hidden><div class="garland"></div><div class="in band ref"><h1>Kitchen help</h1><div class="chips"><a href="#measurements">Measurements</a><a href="#terms">Cooking terms</a><a href="#hacks">Helpful hacks</a><a href="#swaps">Swaps</a><a href="#safe">Food safety</a></div>
+<div class="conv"><h3 style="margin:0">Quick converter</h3><div><input id="ca" type="text" inputmode="decimal" value="1/2" aria-label="Amount"><select id="cu" aria-label="Unit"><option value="4.92892">teaspoons</option><option value="14.7868">tablespoons</option><option value="29.5735">fluid ounces</option><option value="236.588" selected>cups</option><option value="473.176">pints</option><option value="946.353">quarts</option><option value="1">milliliters</option></select></div><p id="co" aria-live="polite"></p></div>
+<h2 id="measurements" style=margin-top:52px>Measurements and conversions</h2>
+<p>All measurements are US standard and level unless a recipe says otherwise.</p>
+<h3>Spoons, cups and beyond</h3>
+<table><thead><tr><th>This much</th><th>Equals</th><th>Metric (about)</th></tr></thead><tbody><tr><td>1 teaspoon</td><td>1/3 tablespoon</td><td>5 mL</td></tr>
+<tr><td>1 tablespoon</td><td>3 teaspoons</td><td>15 mL</td></tr>
+<tr><td>1/8 cup</td><td>2 tablespoons (1 fl oz)</td><td>30 mL</td></tr>
+<tr><td>1/4 cup</td><td>4 tablespoons (2 fl oz)</td><td>60 mL</td></tr>
+<tr><td>1/3 cup</td><td>5 tablespoons + 1 teaspoon</td><td>80 mL</td></tr>
+<tr><td>1/2 cup</td><td>8 tablespoons (4 fl oz)</td><td>120 mL</td></tr>
+<tr><td>2/3 cup</td><td>10 tablespoons + 2 teaspoons</td><td>160 mL</td></tr>
+<tr><td>3/4 cup</td><td>12 tablespoons (6 fl oz)</td><td>180 mL</td></tr>
+<tr><td>1 cup</td><td>16 tablespoons (8 fl oz)</td><td>240 mL</td></tr>
+<tr><td>1 pint</td><td>2 cups</td><td>475 mL</td></tr>
+<tr><td>1 quart</td><td>4 cups (2 pints)</td><td>950 mL</td></tr>
+<tr><td>1 gallon</td><td>16 cups (4 quarts)</td><td>3.8 L</td></tr>
+<tr><td>1 ounce (weight)</td><td>1/16 pound</td><td>28 g</td></tr>
+<tr><td>1 pound</td><td>16 ounces</td><td>454 g</td></tr>
+</tbody></table>
+<h3>What a cup weighs</h3>
+<table><thead><tr><th>Ingredient</th><th>Amount</th><th>Grams</th></tr></thead><tbody><tr><td>All-purpose or bread flour</td><td>1 cup</td><td>120</td></tr>
+<tr><td>Granulated sugar</td><td>1 cup</td><td>198</td></tr>
+<tr><td>Brown sugar, packed</td><td>1 cup</td><td>213</td></tr>
+<tr><td>Powdered sugar, unsifted</td><td>1 cup</td><td>113</td></tr>
+<tr><td>Butter</td><td>1/2 cup (1 stick)</td><td>113</td></tr>
+<tr><td>Vegetable oil</td><td>1 cup</td><td>198</td></tr>
+<tr><td>Milk</td><td>1 cup</td><td>227</td></tr>
+<tr><td>Sour cream</td><td>1 cup</td><td>227</td></tr>
+<tr><td>Old-fashioned or quick oats</td><td>1 cup</td><td>89</td></tr>
+<tr><td>Cornmeal, whole</td><td>1 cup</td><td>138</td></tr>
+<tr><td>Chocolate chips</td><td>1 cup</td><td>170</td></tr>
+<tr><td>Walnuts, chopped</td><td>1 cup</td><td>113</td></tr>
+<tr><td>Cornstarch</td><td>1/4 cup</td><td>28</td></tr>
+<tr><td>Honey</td><td>1 tablespoon</td><td>21</td></tr>
+</tbody></table>
+<h3>Oven temperatures</h3>
+<table><thead><tr><th>Fahrenheit</th><th>Celsius (rounded)</th><th>Old recipes call it</th></tr></thead><tbody><tr><td>250°F</td><td>120°C</td><td>Very slow</td></tr>
+<tr><td>300°F</td><td>150°C</td><td>Slow</td></tr>
+<tr><td>325°F</td><td>165°C</td><td>Moderately slow</td></tr>
+<tr><td>350°F</td><td>175°C</td><td>Moderate</td></tr>
+<tr><td>375°F</td><td>190°C</td><td>Moderately hot</td></tr>
+<tr><td>400°F</td><td>205°C</td><td>Hot</td></tr>
+<tr><td>425°F</td><td>220°C</td><td>Hot</td></tr>
+<tr><td>450°F</td><td>230°C</td><td>Very hot</td></tr>
+</tbody></table>
+<h3>Swapping pans</h3>
+<p>Pans with a similar area can usually trade places. A thinner layer bakes faster, so check early.</p>
+<table><thead><tr><th>Pan</th><th>Area (sq in)</th><th>Close match</th></tr></thead><tbody><tr><td>8-inch round</td><td>50</td><td>7-inch square (49)</td></tr>
+<tr><td>9-inch round</td><td>64</td><td>8-inch square</td></tr>
+<tr><td>8-inch square</td><td>64</td><td>9-inch round</td></tr>
+<tr><td>9-inch square</td><td>81</td><td>10-inch round (79)</td></tr>
+<tr><td>9 x 13-inch</td><td>117</td><td>Two 9-inch rounds (127)</td></tr>
+</tbody></table>
+<h3>Shorthand on old recipe cards</h3>
+<table><thead><tr><th>Written as</th><th>Means</th></tr></thead><tbody><tr><td>t. or tsp.</td><td>Teaspoon</td></tr>
+<tr><td>T., Tb. or tbsp.</td><td>Tablespoon</td></tr>
+<tr><td>c.</td><td>Cup</td></tr>
+<tr><td>pt., qt., gal.</td><td>Pint, quart, gallon</td></tr>
+<tr><td>oz., lb. or #</td><td>Ounce, pound</td></tr>
+<tr><td>Pinch</td><td>About 1/16 teaspoon</td></tr>
+<tr><td>Dash</td><td>About 1/8 teaspoon</td></tr>
+<tr><td>Oleo</td><td>Margarine</td></tr>
+<tr><td>Sweet milk</td><td>Regular milk, not buttermilk</td></tr>
+</tbody></table>
+<h2 id="terms" style=margin-top:52px>Cooking terms</h2>
+<table id="terms-t"><thead><tr><th>Term</th><th>What it means</th></tr></thead><tbody><tr><td>Al dente</td><td>Pasta cooked until tender but still a little firm in the middle</td></tr>
+<tr><td>Baste</td><td>Spoon or brush juices, fat or sauce over food as it cooks</td></tr>
+<tr><td>Blanch</td><td>Boil briefly, then cool in ice water to stop the cooking</td></tr>
+<tr><td>Braise</td><td>Brown, then cook slowly, covered, in a small amount of liquid</td></tr>
+<tr><td>Broil</td><td>Cook close to high heat from above</td></tr>
+<tr><td>Brown</td><td>Cook over medium-high heat until the surface turns deep golden</td></tr>
+<tr><td>Caramelize</td><td>Cook slowly until the sugars turn brown and sweet</td></tr>
+<tr><td>Chop, dice, mince</td><td>Cut into rough pieces, small even cubes, or very tiny bits</td></tr>
+<tr><td>Cream</td><td>Beat butter and sugar together until pale and fluffy</td></tr>
+<tr><td>Cut in</td><td>Work cold butter or shortening into flour until it looks like coarse crumbs</td></tr>
+<tr><td>Deglaze</td><td>Add liquid to a hot pan and scrape up the browned bits</td></tr>
+<tr><td>Dredge</td><td>Coat lightly in flour, crumbs or sugar</td></tr>
+<tr><td>Drizzle</td><td>Pour in a thin stream over the top</td></tr>
+<tr><td>Fold</td><td>Combine gently with a scooping motion so the air stays in</td></tr>
+<tr><td>Julienne</td><td>Cut into thin matchsticks</td></tr>
+<tr><td>Knead</td><td>Press, fold and turn dough until smooth and stretchy</td></tr>
+<tr><td>Marinate</td><td>Soak in a seasoned liquid before cooking</td></tr>
+<tr><td>Parboil</td><td>Boil until partly cooked, to finish another way</td></tr>
+<tr><td>Poach</td><td>Cook gently in liquid that barely moves</td></tr>
+<tr><td>Proof</td><td>Let yeast dough rise, or test that yeast is alive in warm water</td></tr>
+<tr><td>Reduce</td><td>Simmer a liquid uncovered until it thickens and its flavor deepens</td></tr>
+<tr><td>Roux</td><td>Fat and flour cooked together to thicken gravy, sauce or soup</td></tr>
+<tr><td>Sauté</td><td>Cook quickly in a little fat over medium-high heat, stirring often</td></tr>
+<tr><td>Scald</td><td>Heat milk until small bubbles form at the edge, just short of boiling</td></tr>
+<tr><td>Sear</td><td>Brown the surface fast over high heat</td></tr>
+<tr><td>Simmer</td><td>Cook just below a boil, with small, gentle bubbles</td></tr>
+<tr><td>Soft or stiff peaks</td><td>Beaten egg whites or cream whose tips flop over, or stand straight up</td></tr>
+<tr><td>Steep</td><td>Soak in hot liquid to draw out flavor</td></tr>
+<tr><td>Temper</td><td>Warm eggs slowly with a little hot liquid so they don’t scramble</td></tr>
+<tr><td>Zest</td><td>The thin colored outer peel of citrus, without the bitter white part</td></tr>
+</tbody></table>
+<h2 id="hacks" style=margin-top:52px>Helpful hacks</h2>
+<h3>Everyday tricks</h3>
+<ul><li><b>Measuring flour:</b> fluff it, spoon it into the cup, and level it off. Scooping packs in extra.</li><li><b>Sticky ingredients:</b> oil the measuring cup first and honey or molasses slides right out.</li><li><b>Fresh eggs or old:</b> a fresh egg sinks and lies flat in water. An older one stands up or floats.</li><li><b>Soup too salty:</b> add more unsalted liquid, vegetables or beans. A potato won’t pull the salt out.</li><li><b>Greasy soup or gravy:</b> chill it, then lift off the hardened fat.</li><li><b>Lumpy gravy:</b> whisk hard, then pour it through a strainer.</li><li><b>Slippery cutting board:</b> lay a damp towel underneath.</li><li><b>Hard brown sugar:</b> seal it overnight with a slice of bread.</li><li><b>Butter still cold:</b> cut it into small cubes and it softens much faster.</li><li><b>Even cookies:</b> use a scoop, and chill the dough if the cookies spread too much.</li><li><b>Tender pancakes and muffins:</b> stop stirring while the batter is still a little lumpy.</li><li><b>Convection ovens:</b> lower the temperature by about 25°F and check early.</li><li><b>Doubling a recipe:</b> taste as you go with salt and spices, and use two pans instead of one deep one.</li></ul>
+<h3 id="swaps">When you’re out of something</h3>
+<table><thead><tr><th>Need</th><th>Use instead</th></tr></thead><tbody><tr><td>1 cup buttermilk</td><td>1 tablespoon lemon juice or vinegar + milk to make 1 cup; let stand 5 minutes</td></tr>
+<tr><td>1 teaspoon baking powder</td><td>1/4 teaspoon baking soda + 1/2 teaspoon cream of tartar + 1/4 teaspoon cornstarch</td></tr>
+<tr><td>1 cup self-rising flour</td><td>1 cup all-purpose flour + 1 1/4 teaspoons baking powder + 1/4 teaspoon salt</td></tr>
+<tr><td>1 cup cake flour</td><td>1 cup all-purpose flour minus 2 tablespoons</td></tr>
+<tr><td>1 tablespoon cornstarch, to thicken</td><td>2 tablespoons all-purpose flour</td></tr>
+<tr><td>1 cup brown sugar</td><td>1 cup granulated sugar + 1/4 cup unsulphured molasses</td></tr>
+<tr><td>1 cup heavy cream, for baking only</td><td>3/4 cup milk + 1/3 cup butter</td></tr>
+<tr><td>1 cup half-and-half</td><td>7/8 cup milk + 1 1/2 tablespoons butter</td></tr>
+<tr><td>1 cup sour cream</td><td>1 cup plain yogurt</td></tr>
+<tr><td>1 ounce unsweetened chocolate</td><td>3 tablespoons cocoa + 1 tablespoon butter</td></tr>
+<tr><td>1 tablespoon fresh herbs</td><td>1 teaspoon dried herbs</td></tr>
+<tr><td>1 small clove garlic</td><td>1/8 teaspoon garlic powder</td></tr>
+<tr><td>2 cups tomato sauce</td><td>3/4 cup tomato paste + 1 cup water</td></tr>
+</tbody></table>
+<h3 id="safe">Keeping it safe</h3>
+<table><thead><tr><th>Food</th><th>Cook to at least</th></tr></thead><tbody><tr><td>Chicken and turkey, whole, pieces or ground</td><td>165°F</td></tr>
+<tr><td>Ground beef, pork or sausage</td><td>160°F</td></tr>
+<tr><td>Steaks, chops and roasts (beef, pork, lamb, veal)</td><td>145°F, then rest 3 minutes</td></tr>
+<tr><td>Fresh or raw ham</td><td>145°F, then rest 3 minutes</td></tr>
+<tr><td>Fish</td><td>145°F, or until it flakes easily</td></tr>
+<tr><td>Egg dishes</td><td>160°F</td></tr>
+<tr><td>Casseroles, stuffing and leftovers</td><td>165°F</td></tr>
+</tbody></table>
+<ul><li><b>Leftovers:</b> refrigerate within 2 hours, or 1 hour if it’s above 90°F. Eat within 3 to 4 days, or freeze.</li><li><b>Big pots:</b> divide into shallow containers so they cool quickly.</li><li><b>Thawing:</b> use the fridge, cold water or the microwave, never the counter.</li><li><b>Canning:</b> older family methods may not meet today’s safety guidance, so compare them with a current tested recipe before using them.</li></ul>
+<h3>Hacks from our family</h3>
+<p>Each cook adds a favorite tip here, with their name.</p>
+<h2 style=margin-top:52px>Where these come from</h2>
+<ul><li><b>Ingredient weights:</b> King Arthur Baking</li><li><b>Substitutions:</b> Colorado State University Extension</li><li><b>Safe cooking temperatures:</b> FoodSafety.gov</li><li><b>Leftovers and thawing:</b> USDA Food Safety and Inspection Service</li><li>Volume, oven and pan conversions are calculated and rounded. Terms, card shorthand and everyday tricks are general kitchen knowledge, not taken from a source.</li></ul>
+</div></section>
+
+<section id="v-send" hidden><div class="garland"></div><div class="in band"><h1>Add your recipe</h1>
+<div class="photo"><div class="stackv"><h2>Start with a photo</h2><p id="pi">Take or choose a photo of a handwritten card, a cookbook page or a scribbled note, then send it to Candida. We’ll type it up and add it to the book for you.</p>
+<label class="btn" id="pl"><input type="file" id="pf" accept="image/*" multiple><span>Choose a photo</span></label>
+<p id="ph"><small>Good light, straight from above. If there’s writing on the back, choose both photos together.</small></p>
+<div class="thumbs" id="pt"></div><p id="ps" role="status"></p><div class="row"><button class="btn" id="go" type="button" hidden>Send the photo</button></div></div>
+<div class="rcard" aria-hidden="true"><p class="hand">Grandma’s rolls</p><i></i><i></i><i></i><i></i><img src="img/small.webp" alt=""></div></div>
+<h2 style="margin-top:44px" id="fh">Or type it in</h2><p style="margin:10px 0 24px">Only the name, ingredients and steps are needed.</p><form class="w" id="fm" autocomplete="off">
+<label>Recipe name<input id="f-title" required></label><label>From the kitchen of<input id="f-cook"></label>
+<label>Chapter<select id="f-chapter"></select></label><label>Serves<input id="f-serves"></label>
+<label>Prep and cook time<input id="f-time"></label><label>Oven temperature<input id="f-oven"></label>
+<label class="f">Ingredients, one on each line<textarea id="f-ingredients" required></textarea></label>
+<label class="f">Steps, one on each line<textarea id="f-steps" required></textarea></label>
+<label class="f">The story behind it<textarea id="f-story"></textarea></label>
+<label class="f">Cook’s note: swaps, tips, the thing nobody wrote down<textarea id="f-tip"></textarea></label>
+<div class="f stackv"><div class="row"><button class="btn" id="fgo">Send the recipe</button><button class="btn lite" type="button" id="fclr">Start over</button></div><p id="say" role="status"></p><textarea id="f-out" readonly hidden aria-label="Your finished recipe"></textarea></div></form></div></section>
+</main>
+<footer><div class="in band"><p class="hand">Made with love, from our kitchens to yours.</p></div></footer>
+
+<script src="recipes.js"></script>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>`&#${c.charCodeAt(0)};`);
+// Chapters: id, name, what goes in it, flower, colour
+const CH=[["appetizers","Appetizers and snacks","Dips, finger foods, party plates","small","pink"],["breakfast","Breakfast and brunch","Eggs, pancakes, casseroles, morning bakes","rose","butter"],["soups","Soups, stews and chili","Anything from the big pot","corner","leaf"],["salads","Salads and dressings","Green, pasta, potato and fruit salads","small","sky"],["mains","Main dishes","Beef, pork, poultry, seafood and meatless","rose","pink"],["sides","Sides and vegetables","Potatoes, beans, rice, vegetables","small","leaf"],["breads","Breads and rolls","Yeast breads, biscuits, quick breads","corner","butter"],["desserts","Desserts","Cakes, pies, cookies, candy","peach","sky"],["drinks","Drinks","Punches, hot drinks, cocktails","rose","pink"],["extras","Sauces, canning and extras","Gravies, jams, pickles, seasoning mixes","small","butter"],["holidays","Holidays and traditions","The dishes that only come out on certain days, and their stories","corner","leaf"]];
+// added: the date it joined the site (newest show on the You gotta try this page). why: one line on why to try it.
+// Recipes. ing: [amount as a number or null, unit and ingredient, plural form if different]. Never change an id once shared: saved hearts use it.
+const SAMPLES=[
+{id:"sample-biscuits",added:"2026-12-20",why:"Tall, flaky, and on the table in half an hour.",ch:"breads",t:"Buttermilk biscuits",sample:1,serves:8,unit:"biscuits",prep:"15 min",cook:"12 to 15 min",oven:"450°F",story:"This is where the story goes: who taught it to whom, who always asks for it, and when it gets made.",
+ing:[[2,"cups all-purpose flour"],[1,"tablespoon baking powder","tablespoons baking powder"],[.25,"teaspoon baking soda","teaspoons baking soda"],[1,"teaspoon salt","teaspoons salt"],[6,"tablespoons cold butter, cubed"],[1,"cup cold buttermilk","cups cold buttermilk"]],
+steps:["Heat the oven to 450°F.","Whisk the flour, baking powder, baking soda and salt in a large bowl.","Cut in the butter until it looks like coarse crumbs.","Pour in the buttermilk and stir just until the dough comes together.","Pat out 1 inch thick on a floured counter, fold in half, and pat out again. Do this three times.","Cut straight down with a floured cutter, without twisting, and set the biscuits close together on a baking sheet.","Bake until golden on top, 12 to 15 minutes."],note:"No buttermilk in the house? See the swaps in Kitchen help.",terms:["Cut in"]},
+{id:"sample-cobbler",added:"2026-12-22",why:"Pantry staples and a bowl of peaches. The crust makes itself.",ch:"desserts",t:"Easy peach cobbler",sample:1,serves:8,unit:"servings",prep:"20 min",cook:"40 to 45 min",oven:"375°F",story:"This is where the story goes, along with a photo of the dish or the original handwritten card.",
+ing:[[.5,"cup butter","cups butter"],[1,"cup all-purpose flour","cups all-purpose flour"],[2,"cups sugar, divided in half"],[1,"tablespoon baking powder","tablespoons baking powder"],[.25,"teaspoon salt","teaspoons salt"],[1,"cup milk","cups milk"],[4,"cups sliced peaches"],[1,"tablespoon lemon juice","tablespoons lemon juice"],[null,"Cinnamon, to sprinkle"]],
+steps:["Heat the oven to 375°F. Melt the butter in a 9 x 13-inch baking dish while it warms.","Stir together the flour, half the sugar, the baking powder and salt. Add the milk and mix just until smooth.","Pour the batter over the melted butter. Don’t stir.","Bring the peaches, lemon juice and the rest of the sugar to a boil, stirring. Spoon over the batter, juice and all. Don’t stir.","Sprinkle with cinnamon. Bake 40 to 45 minutes, until golden and bubbling at the edges. Serve warm."],note:"For a double batch, use two dishes instead of one deep one.",terms:[]},
+{id:"sample-chili",added:"2026-12-21",why:"One pot, and even better the next day.",ch:"soups",t:"Big pot beef chili",sample:1,serves:6,unit:"servings",prep:"15 min",cook:"1 hour",story:"This is where the story goes: the snow days, the ball games, the secret ingredient.",
+ing:[[1,"pound ground beef","pounds ground beef"],[1,"large onion, chopped","large onions, chopped"],[2,"cloves garlic, minced"],[2,"tablespoons chili powder"],[1,"teaspoon ground cumin","teaspoons ground cumin"],[1,"can (28 oz) diced tomatoes","cans (28 oz) diced tomatoes"],[2,"cans (15 oz) kidney beans, drained","cans (15 oz) kidney beans, drained"],[1,"cup water","cups water"],[null,"Salt, to taste"]],
+steps:["Brown the beef with the onion in a large pot over medium-high heat, until no pink is left. Drain off the fat.","Stir in the garlic, chili powder and cumin and cook for 1 minute.","Add the tomatoes, beans and water and bring to a boil.","Turn the heat down and simmer, partly covered, until thick, about 45 minutes. Stir now and then.","Taste and add salt."],note:"Tastes even better the next day.",terms:["Brown","Simmer"]}
+];
+let R=SAMPLES,fam=[],loaded=false;
+let saved=[];try{saved=JSON.parse(localStorage.getItem("cookbook-saved"))||[]}catch{}
+let ticks={},mult={},canAdd=false;
+const fl=n=>`<img src="img/${n}.webp" alt="" loading="lazy">`;
+const chap=i=>CH.find(c=>c[0]===i);
+const item=(h,n,b,s,c)=>`<li><a href="#${h}" style="--c:var(--${c})">${fl(n)}<span><b>${esc(b)}</b><small>${s}</small></span></a></li>`;
+const card=r=>{const c=chap(r.ch);return item(r.id,c[3],r.t,(r.sample?'<span class="tag">Sample</span> ':isNew(r)?'<span class="tag">New</span> '+(r.cook_name?"From the kitchen of "+esc(r.cook_name)+"<br>":""):r.cook_name?"From the kitchen of "+esc(r.cook_name)+"<br>":"")+c[1],c[4])};
+const drawChaps=()=>$("chaps").innerHTML=CH.map(c=>{const n=R.filter(r=>r.ch===c[0]).length;return item(c[0],c[3],c[1],c[2]+(n?`<br><b style="font:inherit;font-weight:800">${R.some(r=>r.ch===c[0]&&!r.sample)?n+" recipe"+(n>1?"s":""):"Sample inside"}</b>`:""),c[4])}).join("")+item("kitchen","corner","Kitchen help","Measurements, cooking terms, hacks, swaps, food safety","sky");
+$("f-chapter").innerHTML=CH.map(c=>`<option value="${c[0]}">${c[1]}</option>`).join("");
+const F=[[1/8,"⅛"],[1/4,"¼"],[1/3,"⅓"],[3/8,"⅜"],[1/2,"½"],[5/8,"⅝"],[2/3,"⅔"],[3/4,"¾"],[7/8,"⅞"]];
+const frac=n=>{let w=Math.floor(n+.02),d=n-w;if(d<.04)return String(w||+n.toFixed(2));const f=F.reduce((a,b)=>Math.abs(b[0]-d)<Math.abs(a[0]-d)?b:a);if(d>.94)return String(w+1);return(w||"")+f[1]};
+const UNI={"¼":" 1/4","½":" 1/2","¾":" 3/4","⅓":" 1/3","⅔":" 2/3","⅛":" 1/8","⅜":" 3/8","⅝":" 5/8","⅞":" 7/8"};
+// "1 1/2 cups flour" becomes [1.5,"cups flour"]. Ranges ("2 to 3") and sizes ("9-inch") stay as written and are not multiplied.
+const split=l=>{const x=l.replace(/[¼½¾⅓⅔⅛⅜⅝⅞]/g,c=>UNI[c]).trim(),m=x.match(/^(\d+\s+\d+\/\d+|\d+\/\d+|\d*\.?\d+)(?=\s|$)\s*(.*)$/);if(!m||/^(to|or|-|–|x)\s*\d/i.test(m[2])||/^[-–]/.test(m[2]))return[null,l];const n=m[1].split(/\s+/).reduce((a,p)=>{const[c,d]=p.split("/");return a+(d?c/d:+c)},0);return isFinite(n)&&n>0?[n,m[2]]:[null,l]};
+const UN="egg|cup|tablespoon|teaspoon|clove|can|pound|ounce|package|stick|slice|quart|pint|jar|box|bag|envelope";
+const word=(g,q)=>q===null?g[1]:g[2]?(q>1?g[2]:g[1]):q>1?g[1].replace(new RegExp("^("+UN+")(?=\\s|$)"),(m,u)=>u==="box"?"boxes":u+"s"):g[1].replace(new RegExp("^(boxe|"+UN+")s(?=\\s|$)"),(m,u)=>u==="boxe"?"box":u);
+const makes=(r,m)=>{const x=r.makes||(r.serves?r.serves+" "+r.unit:"");const k=x.match(/^(\d+)( to |-|–)?(\d+)?(.*)$/);return!k?x:frac(k[1]*m)+(k[3]?" to "+frac(k[3]*m):"")+k[4]};
+const def=t=>[...document.querySelectorAll("#terms-t tr")].find(r=>r.cells[0].textContent===t)?.cells[1].textContent||"";
+function recipe(r){const m=mult[r.id]||1,on=saved.includes(r.id),t=ticks[r.id]??=[];
+const facts=[["Makes",makes(r,m)],["Time",r.time],["Prep",r.prep],["Cook",r.cook],["Oven",r.oven]].filter(f=>f[1]);
+$("rs").querySelectorAll(".body").forEach(b=>{const me=b.parentNode.id==="r-"+r.id;b.parentNode.hidden=!me;if(!me)b.innerHTML=""});
+$("r-"+r.id).firstChild.innerHTML=`<img class="bloom" src="img/${chap(r.ch)[3]}.webp" alt=""><div class="stackv"><a href="#${r.ch}">${chap(r.ch)[1]}</a><h1>${esc(r.t)}</h1><p>${r.sample?'<span class="tag">Sample recipe, to show how a page looks</span>':""}</p>${r.cook_name||r.sample?`<p class="hand">From the kitchen of ${esc(r.cook_name||"your cook’s name")}</p>`:""}<dl class="facts">${facts.map(f=>`<div><dt>${f[0]}:</dt><dd>${esc(f[1])}</dd></div>`).join("")}</dl><button class="btn lite" id="heart" aria-pressed="${on}">${on?"♥ Saved":"♡ Save this recipe"}</button></div>
+<div class="two"><div><h2>Ingredients</h2><fieldset class="scale" aria-label="Batch size">${[[.5,"½"],[1,"1"],[2,"2"],[3,"3"]].map(([v,l])=>`<label><input type="radio" name="m" id="m${v*2}" value="${v}" ${v===m?"checked":""} aria-label="${l} times the recipe"><span>${l}×</span></label>`).join("")}</fieldset>
+<ul class="ing">${r.ing.map((g,i)=>{const q=g[0]===null?null:g[0]*m,x=word(g,q);return`<li><label><input type="checkbox" data-i="${i}" id="i${i}" ${t[i]?"checked":""}><span>${q===null?"":`<b>${frac(q)}</b> `}${esc(x)}</span></label></li>`}).join("")}</ul><button class="btn" id="shop" style="margin-top:18px">Add to shopping list</button><p id="shopm" role="status" style="margin-top:10px"></p></div>
+<div><h2>Steps</h2><ol class="steps">${r.steps.map(s=>`<li>${esc(s)}</li>`).join("")}</ol>${r.story?`<div class="note p"><p class="hand">The story behind it</p>${esc(r.story)}</div>`:""}${r.note?`<div class="note"><b>Cook’s note:</b> ${esc(r.note)}</div>`:""}${r.terms?.length?`<div class="note g"><b>Words in this recipe</b><dl>${r.terms.map(w=>`<dt>${w}</dt><dd>${esc(def(w))}</dd>`).join("")}</dl></div>`:""}</div></div>${r.photos?.length?`<div class="orig"><h2>The original</h2>${r.photos.filter(p=>/^[\w-]+$/.test(p)).map(p=>`<img src="photos/${p}.jpg" alt="Photo of the original recipe" loading="lazy">`).join("")}</div>`:""}${canAdd&&r.fam?`<div class="row tools"><button class="btn lite" id="ed">Fix something</button><button class="btn lite" id="rm">Remove this recipe</button></div>`:""}`}
+const isNew=r=>!r.sample&&Date.now()-new Date(r.added.length>10?r.added:r.added+"T00:00")<30*864e5;
+// One lasting frame per recipe, so a comment stays with its own recipe.
+function frames(){for(const r of R){let a=$("r-"+r.id);if(!a){a=document.createElement("article");a.className="card";a.id="r-"+r.id;a.hidden=true;a.innerHTML=`<div class="body"></div><div class="talk stackv" id="talk-${esc(r.id)}" data-comment-target><h2>Made it? Tell the cook</h2><p>Send the family a note about <b class="tt"></b>: how it turned out, what you changed, who asked for seconds.</p><button class="btn say">Send a note</button><p class="saymsg" role="status"></p></div>`;$("rs").append(a)}a.querySelector(".tt").textContent=r.t}
+for(const a of[...$("rs").children])if(!R.some(r=>"r-"+r.id===a.id))a.remove()}
+const feat=r=>`<div class="feat"><div class="stackv"><p class="hand">${r.sample?"Sample, to show how it looks":r.cook_name?"From the kitchen of "+esc(r.cook_name):"New in the book"}</p><h2>${esc(r.t)}</h2><p>${esc(r.why||"")}</p><a class="btn" href="#${r.id}">See the recipe</a></div><img src="img/${r.ch==="desserts"?"peach":"corner"}.webp" alt=""></div>`;
+function drawNew(){const N=R.slice().sort((a,b)=>String(b.added).localeCompare(String(a.added))).slice(0,9);
+$("tf").innerHTML=feat(N[0]);$("tl").innerHTML=N.slice(1).map(card).join("");$("tm").hidden=N.length<2;
+$("tease").innerHTML=`<h2>You gotta try this!</h2>${feat(N[0])}<p style="margin-top:14px"><a href="#try">See all the new recipes</a></p>`}
+function draw(){R=fam.length?fam:SAMPLES;drawChaps();frames();drawNew()}
+draw();
+const canShare=d=>!!navigator.share&&(!navigator.canShare||navigator.canShare(d));
+// Opens the phone's own share sheet (texts, email). Elsewhere it copies the words instead.
+async function send(d,out){if(canShare(d))try{await navigator.share(d);out.textContent="Thank you!";return}catch(e){if(e.name==="AbortError"){out.textContent="";return}}
+try{await navigator.clipboard.writeText(d.text);out.textContent="Copied. Paste it into a text or email to Candida"+(d.files?", and attach your photo.":".")}catch{out.textContent="Text or email it to Candida"+(d.files?" with your photo attached.":".")}}
+$("rs").addEventListener("click",e=>{const b=e.target.closest(".say");if(!b)return;const t=b.closest(".talk");send({text:"I made "+t.querySelector(".tt").textContent+" from our family cookbook! "},t.querySelector(".saymsg"))});
+const cur=()=>R.find(r=>"#"+r.id===location.hash);
+$("rs").addEventListener("click",e=>{if(e.target.id!=="heart")return;const r=cur();saved=saved.includes(r.id)?saved.filter(x=>x!==r.id):[...saved,r.id];try{localStorage.setItem("cookbook-saved",JSON.stringify(saved))}catch{}recipe(r);$("heart").focus()});
+$("rs").addEventListener("change",e=>{const r=cur(),t=e.target;if(t.name==="m"){mult[r.id]=+t.value;recipe(r);$(t.id).focus()}else if(t.dataset.i)ticks[r.id][t.dataset.i]=t.checked});
+// Shopping list: recipes with their batch size, extra items, and what is checked off.
+let shop={recipes:[],extra:[],got:[]};try{const x=JSON.parse(localStorage.getItem("cookbook-shopping"));if(x&&Array.isArray(x.recipes)&&Array.isArray(x.extra)&&Array.isArray(x.got))shop=x}catch{}
+const keepShop=()=>{try{localStorage.setItem("cookbook-shopping",JSON.stringify(shop))}catch{}};
+// The same ingredient in two recipes becomes one line.
+function shopItems(){const M=new Map();for(const r of shop.recipes)for(const g of r.ing){const one=g[0]===null?g[1]:word(g,1),k=(g[0]===null?"~":"")+one.toLowerCase(),o=M.get(k);if(o){if(g[0]!==null)o.n+=g[0]}else M.set(k,{k,n:g[0],g:[0,one,g[2]]})}
+for(const x of shop.extra)if(!M.has("+"+x.toLowerCase()))M.set("+"+x.toLowerCase(),{k:"+"+x.toLowerCase(),n:null,g:[null,x]});
+return[...M.values()].map(o=>({k:o.k,q:o.n===null?"":frac(o.n),x:word([o.n,...o.g.slice(1)],o.n)}))}
+function drawShop(){const I=shopItems();$("sr").innerHTML=shop.recipes.map((r,i)=>`<button data-r="${i}" aria-label="Take ${esc(r.t)} off the list">${esc(r.t)}${r.m===1?"":" "+(r.m===.5?"½":r.m)+"×"} ✕</button>`).join("");
+$("sl").innerHTML=I.map((o,i)=>`<li><label><input type="checkbox" id="s${i}" data-k="${esc(o.k)}" ${shop.got.includes(o.k)?"checked":""}><span>${o.q?`<b>${o.q}</b> `:""}${esc(o.x)}</span></label></li>`).join("");$("se").hidden=!!I.length;$("sb").hidden=!I.length;$("sm").textContent=""}
+$("sr").addEventListener("click",e=>{const i=e.target.closest("[data-r]")?.dataset.r;if(i===undefined)return;shop.recipes.splice(+i,1);keepShop();drawShop()});
+$("sl").addEventListener("change",e=>{const k=e.target.dataset.k;shop.got=shop.got.filter(x=>x!==k);if(e.target.checked)shop.got.push(k);keepShop()});
+$("sf").addEventListener("submit",e=>{e.preventDefault();const v=$("si").value.trim();if(!v)return;if(!shop.extra.some(x=>x.toLowerCase()===v.toLowerCase()))shop.extra.push(v);$("si").value="";keepShop();drawShop();$("si").focus()});
+$("sd").addEventListener("click",()=>{const G=new Set(shop.got),kk=g=>(g[0]===null?"~":"")+(g[0]===null?g[1]:word(g,1)).toLowerCase();for(const r of shop.recipes)r.ing=r.ing.filter(g=>!G.has(kk(g)));shop.recipes=shop.recipes.filter(r=>r.ing.length);shop.extra=shop.extra.filter(x=>!G.has("+"+x.toLowerCase()));shop.got=[];keepShop();drawShop()});
+$("sx").addEventListener("click",()=>{const b=$("sx");if(!b.dataset.sure){b.dataset.sure=1;b.textContent="Tap again to clear everything";setTimeout(()=>{delete b.dataset.sure;b.textContent="Start a new list"},4000);return}delete b.dataset.sure;b.textContent="Start a new list";shop={recipes:[],extra:[],got:[]};keepShop();drawShop()});
+$("sc").addEventListener("click",async()=>{const text="Shopping list\n"+shopItems().filter(o=>!shop.got.includes(o.k)).map(o=>"- "+(o.q?o.q+" ":"")+o.x).join("\n");
+if(navigator.share&&matchMedia("(pointer:coarse)").matches)try{await navigator.share({text});return}catch(e){if(e.name==="AbortError")return}
+try{await navigator.clipboard.writeText(text);$("sm").textContent="Copied. Paste it into a text or a note."}catch{$("sm").textContent="Copying isn’t allowed here."}});
+$("rs").addEventListener("click",e=>{if(e.target.id!=="shop")return;const r=cur(),m=mult[r.id]||1;shop.recipes=[...shop.recipes.filter(x=>x.id!==r.id),{id:r.id,t:r.t,m,ing:r.ing.map(g=>[g[0]===null?null:g[0]*m,g[1],g[2]])}];
+// A fresh batch means buying it again, so untick its items.
+const ks=r.ing.map(g=>(g[0]===null?"~":"")+(g[0]===null?g[1]:word(g,1)).toLowerCase());shop.got=shop.got.filter(k=>!ks.includes(k));keepShop();$("shopm").innerHTML='Added. <a href="#shopping">See the list</a>'});
+const KIT={kitchen:0,measurements:1,terms:1,hacks:1,swaps:1,safe:1};
+function route(e){let h=location.hash.slice(1)||"home";const r=R.find(x=>x.id===h),c=chap(h),late=!r&&h.startsWith("f-");
+let v=r?"recipe":c||late||h==="saved"?"list":h in KIT?"kitchen":h==="send"||h==="try"||h==="shopping"?h:"home";
+for(const s of["home","list","try","shopping","recipe","kitchen","send"])$("v-"+s).hidden=s!==v;
+if(r)recipe(r);if(v==="shopping")drawShop();
+if(v==="list"){if(late){$("lt").textContent=loaded?"That recipe isn’t here":"Opening the recipe…";$("ld").textContent=loaded?"It may have been removed.":"";$("ll").innerHTML="";$("le").innerHTML=loaded?'<a class="btn" href="#home">Browse the recipes</a>':""}else{const L=R.filter(x=>c?x.ch===h:saved.includes(x.id));$("lt").textContent=c?c[1]:"Saved recipes";$("ld").textContent=c?c[2]:"Your own favorites, kept on this phone or computer.";$("ll").innerHTML=L.map(card).join("");
+$("le").innerHTML=L.length?"":c?'<p>No recipes in this chapter yet. Be the first to send one in.</p><a class="btn" href="#send">Add your recipe</a>':'<p>Nothing saved yet. Open a recipe and tap “Save this recipe” to keep it here.</p><a class="btn" href="#home">Browse the recipes</a>'}}
+const n=v==="kitchen"||v==="send"||v==="try"||v==="shopping"?v:h==="saved"?"saved":"home";
+document.querySelectorAll("nav a[data-n]").forEach(a=>a.dataset.n===n?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+if(e===0)return;if(KIT[h])$(h).scrollIntoView();else scrollTo(0,0)}
+addEventListener("hashchange",route);
+$("q").addEventListener("input",()=>{const q=$("q").value.trim().toLowerCase();$("found").hidden=!q;$("browse").hidden=!!q;if(!q)return;
+const rs=R.filter(r=>[r.t,r.cook_name,chap(r.ch)[1],...r.ing.map(g=>g[1])].join(" ").toLowerCase().includes(q));
+const hs=[...document.querySelectorAll("#v-kitchen tr:has(td),#v-kitchen li")].filter(e=>e.textContent.toLowerCase().includes(q)).slice(0,12);
+$("found").innerHTML=(rs.length?`<h2>Recipes</h2><ul class="chaps">${rs.map(card).join("")}</ul>`:"")+(hs.length?`<h2 style="margin-top:28px">Kitchen help</h2><table style="margin-top:12px">${hs.map(e=>e.cells?`<tr><td>${esc(e.cells[0].textContent)}</td><td>${esc([...e.cells].slice(1).map(c=>c.textContent).join(", "))}</td></tr>`:`<tr><td colspan="2" style="font-weight:400">${esc(e.textContent)}</td></tr>`).join("")}</table>`:"")||"<p>Nothing found. Try one word, like “peach” or “simmer.”</p>"});
+const num=s=>{const p=s.trim().split(/\s+/).map(x=>{const[a,b]=x.split("/");return b?a/b:+x});return s.trim()?p.reduce((a,b)=>a+b,0):NaN};
+function conv(){const n=num($("ca").value),ml=n*$("cu").value;$("co").textContent=!isFinite(ml)||ml<=0?"Type an amount like 1/2, 1 1/2 or 0.75.":"That’s about "+[[236.588,"cup"],[14.7868,"tablespoon"],[4.92892,"teaspoon"]].map(([d,u])=>{const x=ml/d;return x<.12?"":frac(x)+" "+u+(x>1.02?"s":"")}).filter(Boolean).concat(Math.round(ml)+" mL").join(", or ")+"."}
+$("ca").addEventListener("input",conv);$("cu").addEventListener("change",conv);conv();
+
+const F_=["title","cook","chapter","serves","time","oven","ingredients","steps","story","tip"],g=i=>$("f-"+i).value.trim(),put=(i,v)=>{const e=$("f-"+i);e.value=v;e.dispatchEvent(new Event("input",{bubbles:true}))};
+const lines=t=>t.split("\n").map(x=>x.replace(/^\s*(?:[-•*]|\d+[.)])\s+/,"").trim()).filter(Boolean);
+const clip=(v,n)=>String(v??"").slice(0,n),list=v=>(Array.isArray(v)?v:[]).map(x=>clip(x,600)).join("\n");
+const saym=$("say");
+$("fclr").addEventListener("click",()=>{for(const i of F_)put(i,i==="chapter"?"appetizers":"");saym.textContent=""});
+$("fm").addEventListener("submit",e=>{e.preventDefault();const o=[g("title"),g("cook")&&"From the kitchen of "+g("cook"),"Chapter: "+chap(g("chapter"))[1],g("serves")&&"Serves: "+g("serves"),g("time")&&"Time: "+g("time"),g("oven")&&"Oven: "+g("oven"),g("story")&&"\n"+g("story"),"\nIngredients",...lines(g("ingredients")).map(x=>"- "+x),"\nSteps",...lines(g("steps")).map((x,i)=>i+1+". "+x),g("tip")&&"\nCook’s note: "+g("tip")].filter(Boolean).join("\n");$("f-out").value=o;$("f-out").hidden=false;send({text:o},saym)});
+let files=[];
+$("pf").addEventListener("change",()=>{files=[...$("pf").files];$("pt").innerHTML="";for(const f of files){const i=new Image();i.alt="Your photo";i.src=URL.createObjectURL(f);$("pt").append(i)}$("go").hidden=!files.length;$("ps").textContent=""});
+$("go").addEventListener("click",()=>send({files,text:"Here’s a recipe for the family cookbook! From the kitchen of: "},$("ps")));
+// Stored recipe to page recipe. Everything here is other people's text, so check its shape.
+const T=(v,n)=>typeof v==="string"?v.slice(0,n):"";
+const conv1=(id,d)=>({id,fam:1,t:T(d.t,120)||"Untitled recipe",cook_name:T(d.cook_name,80),ch:chap(d.ch)?d.ch:"extras",makes:T(d.makes,60),time:T(d.time,80),oven:T(d.oven,60),ing:(Array.isArray(d.ing)?d.ing:[]).map(x=>[typeof x?.n==="number"&&x.n>0?x.n:null,T(x?.x,300)]),steps:(Array.isArray(d.steps)?d.steps:[]).map(x=>T(x,1500)).filter(Boolean),story:T(d.story,3000),note:T(d.note,1500),why:T(d.story,3000).length>150?T(d.story,3000).slice(0,150).replace(/\s+\S*$/,"")+"…":T(d.story,150),photos:(Array.isArray(d.photos)?d.photos:[]).filter(p=>typeof p==="string"&&/^[\w-]+$/.test(p)),added:T(d.added,40)||"2026-12-22",terms:[...document.querySelectorAll("#terms-t tbody tr")].map(t=>t.cells[0].textContent).filter(w=>["Baste","Blanch","Braise","Broil","Deglaze","Dredge","Fold","Julienne","Knead","Marinate","Parboil","Poach","Scald","Sear","Simmer","Steep","Temper","Cut in","Sauté"].includes(w)&&new RegExp("(^|[^a-z])"+w+"(?![a-z])","i").test((d.steps||[]).join(" "))).slice(0,4)});
+loaded=true;fam=(window.RECIPES||[]).map(r=>{const x=conv1(r.id,{...r,ing:r.ingredients.map(split).map(([n,x])=>({n,x})),makes:r.serves});if(r.why)x.why=r.why;return x});draw();
+let inst=null;addEventListener("beforeinstallprompt",e=>{e.preventDefault();inst=e;$("inst").hidden=false});$("inst").addEventListener("click",()=>{inst?.prompt();$("inst").hidden=true});
+if("serviceWorker"in navigator&&location.protocol==="https:"||location.hostname==="localhost")navigator.serviceWorker.register("sw.js").catch(()=>{});
+route();
+}</script>
+</body></html>
