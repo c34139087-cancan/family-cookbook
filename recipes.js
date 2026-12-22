@@ -54,7 +54,7 @@ window.RECIPES=[
    "2 packs active dry yeast",
    "4 1/2 cups self-rising flour",
    "2 eggs, beaten",
-   "2 tablespoons salt",
+   "2 teaspoons salt",
    "6 tablespoons sugar",
    "2 cups hot water",
    "4 tablespoons shortening"
@@ -70,7 +70,7 @@ window.RECIPES=[
    "Bake 10 minutes in the center of the oven, or until a knife comes out clean."
   ],
   "story": "Everybody’s fave!",
-  "note": "",
+  "note": "The handwritten page says tablespoons of salt, but Mama says it’s teaspoons.",
   "photos": [
    "yeast-rolls"
   ]
