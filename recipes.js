@@ -74,5 +74,30 @@ window.RECIPES=[
   "photos": [
    "yeast-rolls"
   ]
+ },
+ {
+  "id": "f-laylay-wraps",
+  "added": "2026-12-22T15:29:00Z",
+  "t": "Laylay Wraps",
+  "cook_name": "Elisha (LayLay)",
+  "ch": "appetizers",
+  "serves": "",
+  "time": "No cooking required",
+  "oven": "",
+  "ingredients": [
+   "Tortillas",
+   "Cream cheese",
+   "Shredded chicken, rotisserie or canned",
+   "Cheese",
+   "Bacon bits, optional"
+  ],
+  "steps": [
+   "Spread the tortillas with cream cheese.",
+   "Top with the shredded chicken, cheese and bacon bits, if you’re using them.",
+   "Roll up and cut into pieces about 1 inch wide."
+  ],
+  "story": "",
+  "note": "Shredded rotisserie chicken is better than canned, but either works.",
+  "photos": []
  }
 ];
